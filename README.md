@@ -35,13 +35,11 @@ broke my build that week.
 ## Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
-
 - [Basics in Messaging Systems](https://mesirendon.com/articles/basics-in-messaging-systems/)
 - [Basics in Event-Driven Architectures](https://mesirendon.com/articles/basics-in-event-driven-architectures/)
 - [nvim-ghrelease](https://mesirendon.com/articles/nvim-ghrelease/)
 - [黄金国](https://mesirendon.com/wandering/colombia/sesquile/%E9%BB%84%E9%87%91%E5%9B%BD/)
 - [The Repertory](https://mesirendon.com/articles/the-repertory/)
-
 <!-- BLOG-POST-LIST:END -->
 
 ## Featured projects
