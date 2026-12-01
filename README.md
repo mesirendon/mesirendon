@@ -2,7 +2,7 @@
 
 # Hi, I'm Mesi 👋
 
-**Software engineer · writer · musician** — building things at [Modak](https://www.modakmakers.com/), writing at [mesirendon.com](https://mesirendon.com), based in Bogotá 🇨🇴
+**Software engineer · writer · musician** — building things at [Jeeves](https://tryjeeves.com/), writing at [mesirendon.com](https://mesirendon.com), based in Bogotá 🇨🇴
 
 [![Blog](https://img.shields.io/badge/blog-mesirendon.com-5E81AC?style=for-the-badge&logo=hugo&logoColor=white)](https://mesirendon.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5E81AC?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mesirendon/)
@@ -23,11 +23,11 @@ reflections, technical write-ups, and the occasional deep dive into whatever
 broke my build that week.
 
 - 🔭 Currently building and tinkering with **Neovim tooling**, **Go**, and
-whatever my blog's pipeline decides to break next
+  whatever my blog's pipeline decides to break next
 - 🎵 Arranging and composing on the side — sheet music lives on [MuseScore](https://musescore.com/mesirendon)
 - ✍️ Writing long-form reflections and technical notes at [mesirendon.com](https://mesirendon.com)
 - 🌱 Into data structures & algorithms, developer tooling, and making small
-workflows less annoying
+  workflows less annoying
 - 💬 Ask me about Neovim, Go, or why it really does matter to test your code.
 
 ---
@@ -35,20 +35,22 @@ workflows less annoying
 ## Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+
 - [Basics in Messaging Systems](https://mesirendon.com/articles/basics-in-messaging-systems/)
 - [Basics in Event-Driven Architectures](https://mesirendon.com/articles/basics-in-event-driven-architectures/)
 - [nvim-ghrelease](https://mesirendon.com/articles/nvim-ghrelease/)
 - [黄金国](https://mesirendon.com/wandering/colombia/sesquile/%E9%BB%84%E9%87%91%E5%9B%BD/)
 - [The Repertory](https://mesirendon.com/articles/the-repertory/)
+
 <!-- BLOG-POST-LIST:END -->
 
 ## Featured projects
 
-| Project | What it does |
-| --- | --- |
-| [**nvim-ghrelease**](https://github.com/mesirendon/nvim-ghrelease) | Create GitHub releases without leaving Neovim |
+| Project                                                                                                | What it does                                                                             |
+| ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
+| [**nvim-ghrelease**](https://github.com/mesirendon/nvim-ghrelease)                                     | Create GitHub releases without leaving Neovim                                            |
 | [**datastructures-and-algorithms-js**](https://github.com/mesirendon/datastructures-and-algorithms-js) | A compilation of the most common data structures & algorithms, implemented in JavaScript |
-| [**dotfiles**](https://github.com/mesirendon/dotfiles) | My personal dev environment — Neovim config, shell, and the rest |
+| [**dotfiles**](https://github.com/mesirendon/dotfiles)                                                 | My personal dev environment — Neovim config, shell, and the rest                         |
 
 ---
 
@@ -67,6 +69,6 @@ workflows less annoying
 
 <div align="center">
 
-*Thanks for stopping by — go read something at [mesirendon.com](https://mesirendon.com) ✌️*
+_Thanks for stopping by — go read something at [mesirendon.com](https://mesirendon.com) ✌️_
 
 </div>
